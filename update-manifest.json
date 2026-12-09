@@ -1,11 +1,11 @@
 {
-  "version": "0.5.1",
-  "notes": "AE 2019–2026 通用兼容测试版：以 CEP 9 / Node 8.6 / Chromium 61 为最低基线，增加旧宿主兼容层和运行环境诊断；支持从 v0.5.0 直接更新。",
+  "version": "0.6.9",
+  "notes": "新增团队 Skill 共享库、手动排行和默认首选。修复候选已采用状态，支持设置候选视频回填时间。",
   "package": {
-    "fileName": "AECanvasBridge-AE-v0.5.1-236250847f99.zip",
-    "url": "https://raw.githubusercontent.com/SHM2046/ae-canvas-bridge-kivi-video-updates/main/AECanvasBridge-AE-v0.5.1-236250847f99.zip",
+    "fileName": "AECanvasBridge-AE-v0.6.9-12be6a62f0de.zip",
+    "url": "https://raw.githubusercontent.com/SHM2046/ae-canvas-bridge-kivi-video-updates/main/AECanvasBridge-AE-v0.6.9-12be6a62f0de.zip",
     "githubAsset": false,
-    "sha256": "236250847f99d8d72dfef0e4a31e593ed4d0487823396857c5d21f827f250700",
-    "size": 160055
+    "sha256": "12be6a62f0de90fc3c2bf36b4807fcafe0ffcfc254bc5af6646d960de1a95b0b",
+    "size": 211283
   }
 }
