@@ -1,11 +1,11 @@
 {
-  "version": "0.6.9",
-  "notes": "新增团队 Skill 共享库、手动排行和默认首选。修复候选已采用状态，支持设置候选视频回填时间。",
+  "version": "0.7.1",
+  "notes": "⑥ Skill 调用支持从排行下载共享版本、另存 .md，投稿作者改为手动填写。支持查看更新、设为新任务默认和 Windows 系统输入。团队账号资料用于后台统计。",
   "package": {
-    "fileName": "AECanvasBridge-AE-v0.6.9-12be6a62f0de.zip",
-    "url": "https://raw.githubusercontent.com/SHM2046/ae-canvas-bridge-kivi-video-updates/main/AECanvasBridge-AE-v0.6.9-12be6a62f0de.zip",
+    "fileName": "AECanvasBridge-AE-v0.7.1-10c025912362.zip",
+    "url": "https://raw.githubusercontent.com/SHM2046/ae-canvas-bridge-kivi-video-updates/main/AECanvasBridge-AE-v0.7.1-10c025912362.zip",
     "githubAsset": false,
-    "sha256": "12be6a62f0de90fc3c2bf36b4807fcafe0ffcfc254bc5af6646d960de1a95b0b",
-    "size": 211283
+    "sha256": "10c025912362ce23475e9769031b5fef6dc325a1779a2956967bebbce438c9f7",
+    "size": 222992
   }
 }
